@@ -1,0 +1,6 @@
+{
+  "name": "Supernova - Protokolle",
+  "description": "Supernova - Eine Anwendung zur Erstellung und Verwaltung von Prüfprotokollen für diverse Geräte nach STK, MTK und DGUV V3. Inklusive Kunden- und Geräteverwaltung sowie KI-gestützter Analyse.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
